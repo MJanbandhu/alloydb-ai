@@ -1,0 +1,3 @@
+alloydb-ai/devrel-demos/infrastructure/easy-alloydb-setup
+here
+DOCKERFILE
