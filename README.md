@@ -46,7 +46,7 @@ User → Cloud Run API → Gemini LLM → SQL Query → AlloyDB → Response
 ---
 
 ## Project Structure
-
+---
 alloydb-nl-sql-app/
 │
 ├── app/
@@ -91,7 +91,7 @@ GOOGLE_API_KEY=
 ## Local Setup
 
 1. Clone the repository  
-git clone https://github.com/<your-username>/alloydb-nl-sql-agent.git  
+git clone https://github.com/MJanbandhu/alloydb-ai.git 
 cd alloydb-nl-sql-agent  
 
 2. Create a virtual environment  

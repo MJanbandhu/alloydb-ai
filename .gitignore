@@ -6,4 +6,3 @@ venv/
 node_modules/
 .DS_Store
 devrel-demos/
-alloydb-nl-sql-app/
