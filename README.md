@@ -17,8 +17,13 @@ The goal of this project is to build an AI agent that:
 
 ---
 
-## Architecture
+## Live Deployment
 
+Cloud Run Service URL:  
+https://alloydb-nl-sql-api-504469163709.asia-south1.run.app
+
+## Architecture
+---
 User → Cloud Run API → Gemini LLM → SQL Query → AlloyDB → Response
 
 ---
@@ -45,21 +50,7 @@ User → Cloud Run API → Gemini LLM → SQL Query → AlloyDB → Response
 
 ---
 
-## Project Structure
----
-alloydb-nl-sql-app/
-│
-├── app/
-│   ├── app.py        # Flask API
-│   ├── db.py         # Database connection
-│   ├── llm.py        # LLM-based SQL generation
-│
-├── Dockerfile
-├── requirements.txt
-├── README.md
-
----
-
+ 
 ## API Endpoint
 
 ### POST `/query`
